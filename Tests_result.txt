@@ -1,0 +1,39 @@
+[==========] Running 11 tests from 4 test suites.
+[----------] Global test environment set-up.
+[----------] 4 tests from SongTest
+[ RUN      ] SongTest.Creation
+[       OK ] SongTest.Creation (0 ms)
+[ RUN      ] SongTest.EmptyTitleThrows
+[       OK ] SongTest.EmptyTitleThrows (2 ms)
+[ RUN      ] SongTest.EmptyAuthorThrows
+[       OK ] SongTest.EmptyAuthorThrows (0 ms)
+[ RUN      ] SongTest.InvalidDurationThrows
+[       OK ] SongTest.InvalidDurationThrows (0 ms)
+[----------] 4 tests from SongTest (11 ms total)
+
+[----------] 1 test from PodcastTest
+[ RUN      ] PodcastTest.Creation
+[       OK ] PodcastTest.Creation (0 ms)
+[----------] 1 test from PodcastTest (1 ms total)
+
+[----------] 5 tests from CatalogManagerTest
+[ RUN      ] CatalogManagerTest.AddAndRetrieve
+[       OK ] CatalogManagerTest.AddAndRetrieve (0 ms)
+[ RUN      ] CatalogManagerTest.SearchByAuthor
+[       OK ] CatalogManagerTest.SearchByAuthor (0 ms)
+[ RUN      ] CatalogManagerTest.SearchByTitle
+[       OK ] CatalogManagerTest.SearchByTitle (0 ms)
+[ RUN      ] CatalogManagerTest.RemoveById
+[       OK ] CatalogManagerTest.RemoveById (0 ms)
+[ RUN      ] CatalogManagerTest.SortByDuration
+[       OK ] CatalogManagerTest.SortByDuration (0 ms)
+[----------] 5 tests from CatalogManagerTest (8 ms total)
+
+[----------] 1 test from AudioItemTest
+[ RUN      ] AudioItemTest.FormattedDuration
+[       OK ] AudioItemTest.FormattedDuration (0 ms)
+[----------] 1 test from AudioItemTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 11 tests from 4 test suites ran. (34 ms total)
+[  PASSED  ] 11 tests.
